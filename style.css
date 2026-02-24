@@ -1,0 +1,113 @@
+/* ===== 1. BODY ===== */
+body {
+    background-color: #f4f6f9;
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    margin: 0;
+}
+
+/* ===== 3. CONTAINER ===== */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* ===== 2. H1 ===== */
+h1 {
+    color: #1a73e8;
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.titulo {
+    text-align: center;
+    font-weight: 300;
+    margin-top: 0;
+}
+
+/* ===== 4. SECTIONS ===== */
+section {
+    margin-bottom: 30px;
+}
+
+/* ===== 5. H2 (3 colores diferentes) ===== */
+#sobre-mi h2 {
+    color: #1a73e8;
+    border-bottom: 2px solid #1a73e8;
+    padding-bottom: 5px;
+}
+
+#experiencia h2 {
+    color: #e63946;
+    border-bottom: 2px solid #e63946;
+    padding-bottom: 5px;
+}
+
+#habilidades h2 {
+    color: #2a9d8f;
+    border-bottom: 2px solid #2a9d8f;
+    padding-bottom: 5px;
+}
+
+#contacto h2 {
+    color: #6a4c93;
+    border-bottom: 2px solid #6a4c93;
+    padding-bottom: 5px;
+}
+
+/* ===== 6. LISTAS ===== */
+ul {
+    list-style: square;
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* ===== 7. FORMULARIO ===== */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-top: 5px;
+}
+
+button {
+    background-color: #1a73e8;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+    button:hover {
+        background-color: #1558b0;
+    }
+
+/* ===== 8. FOOTER ===== */
+footer {
+    background-color: #1a73e8;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+    footer a {
+        color: white;
+        text-decoration: none;
+    }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
